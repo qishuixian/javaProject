@@ -199,7 +199,7 @@ E:/my/javaProjects/
 | [Day52](docs/DAY52_DATA_SCOPE.md) | 数据范围 | 实现老师/管理员两类范围；禁止请求参数直接授予管理员权限 |
 | [Day53](docs/DAY53_SCOPE_CONSISTENCY.md) | 查询权限一致性 | 列表、详情、候选、导出使用同一范围；逐一验证越权访问 |
 | [Day54](docs/DAY54_FAIL_CLOSED.md) | 权限失败处理 | 模拟权限提供方异常、空范围、禁用账号；不能异常后放开数据 |
-| Day55 | 业务计数口径 | 设计 databaseTotal/total；筛选改变 total，完整授权范围仍受约束 |
+| [Day55](docs/DAY55_COUNT_SEMANTICS.md) | 业务计数口径 | 设计 databaseTotal/total；筛选改变 total，完整授权范围仍受约束 |
 | Day56 | Excel 导入 | 读取小型合成表格，验证重复教师、空列、非法格式；生成逐行错误 |
 | Day57 | 大文件导出 | 分批写出数据；验证中文文件名、行数、权限和输出流关闭 |
 | Day58 | 审核状态与历史 | 保存审核动作和修改记录；定义合法状态迁移及重复提交规则 |

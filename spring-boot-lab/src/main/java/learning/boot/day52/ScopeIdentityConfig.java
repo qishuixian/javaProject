@@ -34,6 +34,6 @@ public class ScopeIdentityConfig implements WebMvcConfigurer {
                 request.setAttribute(ScopeIdentity.ATTRIBUTE, actor);
                 return true;
             }
-        }).addPathPatterns("/api/day52/**", "/api/day53/**");
+        }).addPathPatterns("/api/day52/**", "/api/day53/**", "/api/day55/**");
     }
 }

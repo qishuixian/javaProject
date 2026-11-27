@@ -17,7 +17,7 @@ class Day51DisabledTest {
     @Test void fixtureEndpointsDoNotExistOutsideLocal() throws Exception {
         mvc.perform(get("/api/day51/me").header("Authorization", "Bearer day51-alice"))
                 .andExpect(status().isNotFound());
-        for (String day : new String[]{"day52", "day53", "day54"}) {
+        for (String day : new String[]{"day52", "day53", "day54", "day55"}) {
             for (String suffix : new String[]{"", "/10001", "/candidates", "/export"}) {
                 mvc.perform(get("/api/"+day+"/teachers"+suffix).header("Authorization", "Bearer day52-admin"))
                         .andExpect(status().isNotFound());
