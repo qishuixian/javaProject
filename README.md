@@ -185,7 +185,7 @@ E:/my/javaProjects/
 | [Day47](docs/DAY47_INDEX_EXPLAIN.md) | 索引与 EXPLAIN | 对筛选排序建立候选索引，记录扫描行数与执行计划变化 |
 | [Day48](docs/DAY48_BATCH_N_PLUS_ONE.md) | 批量与 N+1 | 将逐条补充教师信息改为批量查询；结果相同且 SQL 次数下降 |
 | [Day49](docs/DAY49_DATASOURCE_POOL.md) | 多数据源与连接池 | 两个本地库演示 @DS；验证代理、事务边界及不存在的数据源 |
-| Day50 | 数据访问验收 | 为组合筛选、分页、回滚建立数据库集成测试，保留执行记录 |
+| [Day50](docs/DAY50_DATA_ACCESS_ACCEPTANCE.md) | 数据访问验收 | 为组合筛选、分页、回滚建立数据库集成测试，保留执行记录 |
 
 阶段验收：不能用 H2 通过代替 MySQL 特有 SQL 的正确性；普通本地事务不自动覆盖跨库或外部 HTTP 操作。优化必须先保证结果集合与顺序不变。
 
