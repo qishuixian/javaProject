@@ -1,0 +1,24 @@
+spring:
+  main:
+    web-application-type: none
+  datasource:
+    dynamic:
+      primary: master
+      strict: true
+      hikari:
+        max-pool-size: 2
+        min-idle: 1
+        connection-timeout: 1000
+      datasource:
+        master:
+          type: com.zaxxer.hikari.HikariDataSource
+          driver-class-name: org.h2.Driver
+          url: jdbc:h2:mem:day49_master;DB_CLOSE_DELAY=-1
+          username: sa
+          password: ''
+        archive:
+          type: com.zaxxer.hikari.HikariDataSource
+          driver-class-name: org.h2.Driver
+          url: jdbc:h2:mem:day49_archive;DB_CLOSE_DELAY=-1
+          username: sa
+          password: ''
