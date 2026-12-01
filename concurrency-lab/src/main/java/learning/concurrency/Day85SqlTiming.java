@@ -1,0 +1,2 @@
+package learning.concurrency;
+public class Day85SqlTiming { public static void main(String[] a)throws Exception{long all=System.currentTimeMillis();long c=measure("COUNT",30),p=measure("分页",20),d=measure("明细",40);System.out.println("接口总耗时="+(System.currentTimeMillis()-all)+"ms；COUNT="+c+"，分页="+p+"，明细="+d); } static long measure(String n,long ms)throws Exception{long s=System.currentTimeMillis();Thread.sleep(ms);return System.currentTimeMillis()-s;} }

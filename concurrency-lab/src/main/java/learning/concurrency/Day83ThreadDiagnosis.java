@@ -1,0 +1,2 @@
+package learning.concurrency;
+public class Day83ThreadDiagnosis { static final Object A=new Object(),B=new Object(); public static void main(String[] a)throws Exception{Thread t1=new Thread(()->{synchronized(A){sleep();synchronized(B){}}},"lock-A");Thread t2=new Thread(()->{synchronized(B){sleep();synchronized(A){}}},"lock-B");t1.start();t2.start();Thread.sleep(100);System.out.println("线程状态："+t1.getState()+"、"+t2.getState()+"；jstack 可定位死锁等待关系");} static void sleep(){try{Thread.sleep(300);}catch(Exception e){Thread.currentThread().interrupt();}} }
