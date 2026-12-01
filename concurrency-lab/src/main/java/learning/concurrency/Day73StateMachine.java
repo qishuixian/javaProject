@@ -1,0 +1,2 @@
+package learning.concurrency;
+public class Day73StateMachine { enum State{PENDING,RUNNING,SUCCESS,FAILED} public static void main(String[] a){State s=State.PENDING; s=move(s,State.RUNNING); s=move(s,State.SUCCESS); System.out.println("最终状态="+s); try{move(s,State.RUNNING);}catch(IllegalStateException e){System.out.println("非法跳转已拒绝");}} static State move(State a,State b){if((a==State.PENDING&&b==State.RUNNING)||(a==State.RUNNING&&(b==State.SUCCESS||b==State.FAILED)))return b;throw new IllegalStateException(a+" -> "+b);} }
