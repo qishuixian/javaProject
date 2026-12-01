@@ -1,0 +1,1 @@
+package learning.concurrency; public class Day62Volatile { private static volatile boolean stopped; public static void main(String[] a)throws Exception { Thread worker=new Thread(()->{while(!stopped){} System.out.println("看到停止标记");}); worker.start(); Thread.sleep(20); stopped=true; worker.join(); System.out.println("volatile只保证可见性，不保证n++原子性"); } }

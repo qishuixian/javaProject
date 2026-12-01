@@ -1,0 +1,1 @@
+package learning.concurrency; import java.util.concurrent.atomic.*; public class Day69Idempotency { public static void main(String[] a){ AtomicBoolean lock=new AtomicBoolean(); int wins=0; if(lock.compareAndSet(false,true)){wins++;lock.set(false);} System.out.println("本实例抢锁成功="+wins+"；生产还需锁持有者校验和数据库唯一约束"); } }

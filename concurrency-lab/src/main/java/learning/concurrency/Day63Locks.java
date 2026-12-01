@@ -1,0 +1,1 @@
+package learning.concurrency; import java.util.concurrent.atomic.*; public class Day63Locks { public static void main(String[] a){ AtomicInteger cas=new AtomicInteger(); for(int i=0;i<1000;i++)cas.incrementAndGet(); System.out.println("CAS="+cas.get()+"；synchronized和Lock也要保护复合操作"); } }

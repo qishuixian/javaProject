@@ -214,16 +214,16 @@ E:/my/javaProjects/
 
 | 天数 | 核心主题 | 当天练习与验收 |
 |---|---|---|
-| Day61 | 线程与共享状态 | 多线程递增复现丢失更新；说明竞态条件 |
-| Day62 | JMM、volatile | 用停止标记理解可见性；解释 volatile 不保证复合操作原子性 |
-| Day63 | synchronized、Lock、CAS | 对比三种计数保护方式；测试异常路径仍能释放锁 |
-| Day64 | 线程池 | 设置核心线程、上限、队列和拒绝策略；用饱和实验记录结果 |
-| Day65 | Future/CompletableFuture | 并行请求两个假服务；处理超时、部分失败和资源关闭 |
-| Day66 | ThreadLocal 与上下文 | 线程池复用下复现身份/MDC 污染，再用 finally 清理修复 |
-| Day67 | 本地缓存与 Redis | 给低敏字典查询加缓存；验证 key 维度、TTL、更新后失效 |
-| Day68 | 缓存常见故障 | 模拟空值穿透、热点失效、批量过期；观察后端请求次数 |
-| Day69 | 分布式锁与幂等 | 两实例抢同一任务；测试锁过期、非持有者释放及数据库唯一约束兜底 |
-| Day70 | 并发综合实验 | 并发提交同一审核请求；验证结果唯一、无身份串用、线程池可关闭 |
+| [Day61](docs/DAY61_CONCURRENCY.md) | 线程与共享状态 | 多线程递增复现丢失更新；说明竞态条件 |
+| [Day62](docs/DAY62_CONCURRENCY.md) | JMM、volatile | 用停止标记理解可见性；解释 volatile 不保证复合操作原子性 |
+| [Day63](docs/DAY63_CONCURRENCY.md) | synchronized、Lock、CAS | 对比三种计数保护方式；测试异常路径仍能释放锁 |
+| [Day64](docs/DAY64_CONCURRENCY.md) | 线程池 | 设置核心线程、上限、队列和拒绝策略；用饱和实验记录结果 |
+| [Day65](docs/DAY65_CONCURRENCY.md) | Future/CompletableFuture | 并行请求两个假服务；处理超时、部分失败和资源关闭 |
+| [Day66](docs/DAY66_CONCURRENCY.md) | ThreadLocal 与上下文 | 线程池复用下复现身份/MDC 污染，再用 finally 清理修复 |
+| [Day67](docs/DAY67_CONCURRENCY.md) | 本地缓存与 Redis | 给低敏字典查询加缓存；验证 key 维度、TTL、更新后失效 |
+| [Day68](docs/DAY68_CONCURRENCY.md) | 缓存常见故障 | 模拟空值穿透、热点失效、批量过期；观察后端请求次数 |
+| [Day69](docs/DAY69_CONCURRENCY.md) | 分布式锁与幂等 | 两实例抢同一任务；测试锁过期、非持有者释放及数据库唯一约束兜底 |
+| [Day70](docs/DAY70_CONCURRENCY.md) | 并发综合实验 | 并发提交同一审核请求；验证结果唯一、无身份串用、线程池可关闭 |
 
 阶段验收：能区分 JVM 内锁和跨进程锁；不把“加锁成功”当作业务绝对只执行一次，必须考虑超时、崩溃和持久化状态。
 
@@ -413,3 +413,4 @@ mvn -pl aic-teaching-service-service -am test
 - [Java 21 文档](https://docs.oracle.com/en/java/javase/21/)
 
 建议读法：带着“这段代码为什么这样写”的问题查文档，然后回到 Demo 验证，再回到原项目解释实现与边界。
+

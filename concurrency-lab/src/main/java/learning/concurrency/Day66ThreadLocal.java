@@ -1,0 +1,1 @@
+package learning.concurrency; import java.util.concurrent.*; public class Day66ThreadLocal { public static void main(String[] a)throws Exception{ ExecutorService e=Executors.newSingleThreadExecutor(); ThreadLocal<String> c=new ThreadLocal<>(); System.out.println(e.submit(()->{c.set("alice"); try{return c.get();}finally{c.remove();}}).get()); e.shutdown(); } }

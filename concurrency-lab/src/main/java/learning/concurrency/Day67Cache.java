@@ -1,0 +1,1 @@
+package learning.concurrency; import java.util.concurrent.*; public class Day67Cache { public static void main(String[] a){ ConcurrentHashMap<String,String> cache=new ConcurrentHashMap<>(); cache.put("teacher:10001","张老师"); System.out.println("命中="+cache.get("teacher:10001")+"；更新后必须删除key"); cache.remove("teacher:10001"); } }

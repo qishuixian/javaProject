@@ -1,0 +1,1 @@
+package learning.concurrency; import java.util.concurrent.*; public class Day68CacheFailure { public static void main(String[] a){ ConcurrentHashMap<String,String> cache=new ConcurrentHashMap<>(); cache.put("missing","#NULL"); System.out.println("空值占位="+cache.get("missing")+"；热点和批量过期需要限流/抖动"); } }
